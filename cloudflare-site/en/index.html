@@ -2,29 +2,104 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Architecture × AI | Fourth Dimension Studio</title>
 <meta name="description" content="Architecture × AI magazine and studio; daily newsletter, articles, free tools and books.">
-<style>*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#f2ead9;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#f2ead9;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
 a{color:#C6A15B;text-decoration:none}a:hover{text-decoration:underline}
 header{border-bottom:1px solid #2a2418;padding:18px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .logo{font-size:22px;font-weight:bold;color:#C6A15B}nav a{margin-inline-start:18px;color:#f2ead9}
 .langs a{margin-inline-start:10px;font-size:14px}
-main{max-width:1100px;margin:auto;padding:40px 5%}
-.hero h1{font-size:44px;line-height:1.4;color:#fff}.hero p{font-size:19px;color:#d8cdb4}
+main{max-width:1200px;margin:auto;padding:40px 5%}
+.hero{display:flex;direction:ltr;align-items:center;gap:4%}
+.hero-text{flex:1 1 43%}.hero-video{flex:0 0 53%}
+.hero-video video{width:100%;height:auto;display:block;border-radius:14px;background:#000}
+.hero h1{font-size:44px;line-height:1.4;color:#fff;margin:0 0 14px}.hero p{font-size:19px;color:#d8cdb4}
+.kicker{color:#C6A15B;letter-spacing:2px;font-size:13px;text-transform:uppercase}
 .btn{display:inline-block;background:#C6A15B;color:#111;padding:12px 26px;border-radius:8px;font-weight:bold}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:24px 0}
+.btn.ghost{background:transparent;color:#C6A15B;border:1px solid #C6A15B}
+.strip{background:#141109;border:1px solid #C6A15B;border-radius:10px;padding:14px 20px;margin:34px 0}
+h2{color:#C6A15B;margin-top:56px;font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:24px 0}
+.tools-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}
 .card{background:#141109;border:1px solid #2a2418;border-radius:12px;padding:20px}
-h2{color:#C6A15B;margin-top:48px}footer{border-top:1px solid #2a2418;padding:24px 5%;color:#a99f86;font-size:14px}
-.strip{background:#141109;border:1px solid #C6A15B;border-radius:10px;padding:14px 20px;margin:28px 0}
-li{margin:8px 0}</style></head><body>
+.card h3{margin-top:0;color:#fff}.card p{color:#d8cdb4}
+.num{color:#C6A15B;font-size:13px;letter-spacing:2px}
+.covers{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:24px 0}
+.covers a{display:block}.covers img{width:100%;height:auto;display:block;border-radius:8px}
+.globe-wrap{display:flex;align-items:center;gap:5%;flex-wrap:wrap}
+.globe{flex:0 0 300px;width:300px;height:300px;border-radius:50%;margin:auto;
+ background:radial-gradient(circle at 35% 30%,#3a2f16,#141109 65%);
+ border:1px solid #C6A15B;box-shadow:0 0 60px rgba(198,161,91,.25) inset,0 0 40px rgba(198,161,91,.15);
+ display:flex;align-items:center;justify-content:center;text-align:center;color:#C6A15B;font-weight:bold;padding:30px}
+.globe-caps{flex:1 1 320px}.globe-caps li{margin:10px 0}
+.more-prompts{display:none}.more-prompts.open{display:grid}
+footer{border-top:1px solid #2a2418;padding:28px 5%;color:#a99f86;font-size:14px;margin-top:60px}
+footer .socials a{margin-inline-end:16px}
+.install ol{margin:6px 0 18px}
+@media(max-width:760px){.hero{flex-direction:column}.hero-video{flex:none;width:100%}.hero-text{width:100%}
+.tools-row{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:32px}}
+</style>
+<!-- seo:start -->
+<link rel="canonical" href="https://fourth-dimension-studio.pages.dev/en/">
+<link rel="alternate" hreflang="fa" href="https://fourth-dimension-studio.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://fourth-dimension-studio.pages.dev/en/">
+<link rel="alternate" hreflang="ar" href="https://fourth-dimension-studio.pages.dev/ar/">
+<link rel="alternate" hreflang="x-default" href="https://fourth-dimension-studio.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fourth Dimension Studio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Architecture × AI | Fourth Dimension Studio">
+<meta property="og:description" content="Architecture × AI magazine and studio; daily newsletter, articles, free tools and books.">
+<meta property="og:url" content="https://fourth-dimension-studio.pages.dev/en/">
+<meta property="og:image" content="https://fourth-dimension-studio.pages.dev/assets/home-cover-360.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Architecture × AI | Fourth Dimension Studio">
+<meta name="twitter:description" content="Architecture × AI magazine and studio; daily newsletter, articles, free tools and books.">
+<meta name="twitter:image" content="https://fourth-dimension-studio.pages.dev/assets/home-cover-360.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<!-- seo:end -->
+</head><body>
 <header><div class="logo">Fourth Dimension Studio</div>
 <nav><a href="/en/">Home</a><a href="/en/articles/">Articles</a><a href="/en/newsletter/">Newsletter</a><a href="/en/about-zahra/">About Zahra</a><a href="/en/privacy-policy/">Privacy Policy</a><span class="langs"><a href="/">فارسی</a><a href="/en/">English</a><a href="/ar/">العربية</a></span></nav></header>
-<main><section class="hero"><h1>Beyond the visible.</h1>
-<p>Spaces, identities and digital experiences designed as one connected world. An architecture × AI magazine and studio.</p>
-<a class="btn" href="/en/articles/">Enter the Fourth Dimension</a></section>
-<div class="strip">Latest newsletter: <a href="/en/newsletter/">In today&#x27;s issue, Monday 7 Dey 1405 — 28 December 2026, 9 architecture and design news items covering 27 December: Rost House in the Alborz foothills that made </a></div>
-<h2>Free tools</h2><div class="grid"><div class="card"><h3>Golden Dimensions</h3><p>Golden proportions for spatial design</p></div><div class="card"><h3>Building Calculator</h3><p>Fast construction calculations</p></div><div class="card"><h3>Room Materials Calculator</h3><p>Estimate materials for a room</p></div><div class="card"><h3>Sun Shadow</h3><p>Sunlight and shadow in design</p></div></div>
-<h2>Articles</h2><div class="grid"><div class="card"><h3>Google AI for Design Studios: Research, Images and Review</h3></div><div class="card"><h3>AI x Gaudí: Design Principles, Civic Space and AI Workflows</h3></div><div class="card"><h3>Es Devlin’s Infinite Library: Books, Movement and Spatial Narrative</h3></div><div class="card"><h3>Farnsworth House: A Glass Room on Eight Columns, Read Through Diagrams</h3></div><div class="card"><h3>What Is an Architectural Concept and How Is It Written? A Complete Guide from Idea to Presentation</h3></div><div class="card"><h3>Architectural Concept Examples from Famous Buildings: Six Ideas That Changed the World</h3></div></div>
-<p><a href="/en/articles/">See all articles</a></p>
-<h2>Books & prompts</h2><p>“AI Prompts for Architects” with 32 prompts for ChatGPT Images, Midjourney and Firefly, alongside the studio’s free books.</p>
-<h2>Villa, facade and interior design</h2><p>Remote design services worldwide. To start, send the word “design” by direct message on the studio Instagram: <a href="https://www.instagram.com/fourth.dimension.studio.ai/">@fourth.dimension.studio.ai</a></p></main>
-<footer>Fourth Dimension Studio — Architecture × AI | <a href="/en/about-zahra/">About Zahra</a> · <a href="/en/privacy-policy/">Privacy Policy</a></footer>
+<main>
+<section class="hero">
+<div class="hero-text" dir="ltr"><div class="kicker">Architecture × AI magazine and studio</div>
+<h1>Beyond the visible.</h1><p>Spaces, identities and digital experiences designed as one connected world.</p>
+<a class="btn" href="/en/articles/">Enter the Fourth Dimension</a></div>
+<div class="hero-video"><video src="/assets/home-hero-video.mp4" poster="/assets/home-hero-poster.jpg" autoplay muted loop playsinline></video></div>
+</section>
+<div class="strip">Latest newsletter (issue 52): <a href="/en/newsletter/2026-12-28/">Daily newsletter — Monday 28 December 2026: Rost House in the Alborz foothills and the two-piece bank card of grandmother and grandchild</a></div>
+<section id="services"><h2>Design, made to order.</h2><p>Architecture and AI design, delivered remotely, anywhere in the world.</p>
+<div class="globe-wrap"><div class="globe">Fourth Dimension Studio</div>
+<ul class="globe-caps"><li>Architecture; from idea to final design</li><li>AI and digital services</li><li>AI visualisation and digital experiences</li><li>Free design tools</li><li>Magazine and articles</li></ul></div>
+<div class="grid"><div class="card"><h3>Villa design</h3><p>A complete home, designed around your land and lifestyle.</p></div><div class="card"><h3>Facade design</h3><p>A striking face for your building, in harmony with its street.</p></div><div class="card"><h3>Interior design</h3><p>Spaces that work beautifully, down to the last detail.</p></div></div>
+<p>Remote villa, facade and interior design services worldwide. To start, send the word “design” by direct message on the studio Instagram: <a href="https://www.instagram.com/fourth.dimension.studio.ai/">@fourth.dimension.studio.ai</a></p></section>
+<section id="free-tools"><div class="kicker">FREE TOOLS</div><h2>Useful tools. Right in your browser.</h2>
+<div class="tools-row"><div class="card"><div class="num">01 / GOLDEN</div><h3>Golden Spaces</h3><p>Golden-ratio (1:1.618) room dimensions for perfectly balanced spaces.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/golden-standalone.html">Open tool →</a></div><div class="card"><div class="num">02 / CALCULATOR</div><h3>Building Calculator</h3><p>Construction calculators: structure, concrete and steel, materials, stairs and standard dimensions.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/building-calculator.html">Open tool →</a></div><div class="card"><div class="num">03 / MATERIALS</div><h3>Room Materials Calculator</h3><p>Calculate the exact paint, wallpaper, tile and ceramic, parquet, drywall, waterproofing and skirting for every space.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/room-materials.html">Open tool →</a></div><div class="card"><div class="num">04 / SUN SHADOW</div><h3>Sun Shadow</h3><p>Calculate sun angles and shadow lengths for any location, date and time.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/sun-shadow-standalone.html">Open tool →</a></div></div>
+<p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/">Explore all tools →</a></p></section>
+<section id="articles"><h2>Expert articles</h2>
+<div class="covers"><a href="/en/articles/smart-home-architecture-ai/"><img src="/assets/home-cover-360.jpg" alt="The Smart Home in Today's Architecture: When the Building Learns" loading="lazy"></a><a href="/en/articles/modern-villa-hot-arid-climate/"><img src="/assets/home-cover-358.jpg" alt="The Modern Villa in Hot, Dry Climates: From the Central Courtyard to AI Simulation" loading="lazy"></a><a href="/en/articles/ai-facade-design/"><img src="/assets/home-cover-322.jpg" alt="AI in Facade Design: From Idea to Buildable Reality" loading="lazy"></a><a href="/en/articles/biophilic-architecture/"><img src="/assets/home-cover-321.jpg" alt="Biophilic Architecture: When Nature Enters the Building" loading="lazy"></a><a href="/en/articles/sustainable-architecture-green-buildings/"><img src="/assets/home-cover-195.jpg" alt="Buildings: the silent actor in the climate crisis" loading="lazy"></a><a href="/en/articles/ai-home-renovation-survey-design-options/"><img src="/assets/home-cover-181.jpg" alt="AI for Home Renovation: From Survey to Design Comparison" loading="lazy"></a></div>
+<p><a href="/en/articles/">See all articles</a></p></section>
+<section id="free-books"><h2>Seven books, seven ways to design better,</h2><p>From AI prompts to modern villas and the reuse of old buildings — each book is a practical tool for architecture, free to read and download.</p>
+<div class="grid"><div class="card"><h3>AI Prompts for Architects</h3><p>32 original AI image prompts for architects — free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/ai-prompts-for-architects.html">Read</a></div><div class="card"><h3>Passive and Low-Energy Homes with AI</h3><p>Passive and low-energy homes designed with AI.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/passive-low-energy-homes-ai.html">Read</a></div><div class="card"><h3>Architecture of Light: Designing with Natural Light and Shadow</h3><p>Designing with natural light and shadow.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/architecture-of-light.html">Read</a></div><div class="card"><h3>Modern Villas with AI</h3><p>A practical guide to designing a villa, from first idea to a buildable design — free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/modern-villas-with-ai.html">Read</a></div><div class="card"><h3>Adaptive Reuse: Transforming Old Buildings into Fresh Spaces</h3><p>Give an old building a new life — without erasing what made it worth keeping — free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/adaptive-reuse.html">Read</a></div><div class="card"><h3>Courtyard Houses and Light</h3><p>Designing homes around open-air rooms - courtyards, light and shade - free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/courtyard-houses-and-light.html">Read</a></div><div class="card"><h3>Small, Smart and Multifunctional Homes</h3><p>Practical ideas for living well in less space - free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/small-smart-multifunctional-homes.html">Read</a></div></div>
+<p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/ai-prompts-for-architects.html">Browse all books</a></p></section>
+<section id="prompts"><div class="kicker">PROMPTS</div><h2>Free Prompts</h2><p>The videos live on Instagram, and their free prompts live here; once the real content arrives, each card will open its own prompt page.</p>
+<div class="grid"><div class="card"><div class="num">Free</div><h3>MATERIAL PORTAL</h3><p>Make a material-portal film from your own building — storyboard first, then video.</p><a href="#prompts">Open prompt →</a></div><div class="card"><div class="num">Free</div><h3>SPEED-RAMP APARTMENT</h3><p>A 10-second first-person speed-ramp apartment tour — in and straight back out.</p><a href="#prompts">Open prompt →</a></div><div class="card"><div class="num">Free</div><h3>VILLA INTERFACE</h3><p>A 10-second photorealistic CGI architectural commercial — a hand builds, shapes and lights a miniature villa.</p><a href="#prompts">Open prompt →</a></div></div>
+<div class="grid more-prompts" id="more-prompts"><div class="card"><div class="num">Free</div><h3>ORIGAMI</h3><p>A 10-second photorealistic cinematic interior transformation — one finger snap unfolds an unfinished room into a luxury living room.</p><a href="#prompts">Open prompt →</a></div><div class="card"><div class="num">Free</div><h3>TOWER ASSEMBLY</h3><p>A 10-second photorealistic first-person construction sequence — gloved hands assemble a blue-glass tower from its foundation.</p><a href="#prompts">Open prompt →</a></div><div class="card"><div class="num">Free</div><h3>SOFA REBORN</h3><p>A 10-second photorealistic cinematic furniture transformation — hand gestures turn a ruined sofa into a luxury ivory bouclé sofa and room.</p><a href="#prompts">Open prompt →</a></div></div>
+<p><button class="btn ghost" id="see-more" type="button">See more</button></p>
+<p>Coming soon: the real prompts are coming soon.</p></section>
+<section id="shop"><h2>Files, books and creative systems.</h2>
+<p><a class="btn" href="#">Visit shop ↗</a></p></section>
+<section id="install-app" class="install"><h2>Install the studio app</h2><p>Like an app, on your phone home screen</p>
+<h3>Android</h3><ol><li>Chrome → three-dot menu</li><li>“Install app” or “Add to Home screen”</li><li>Confirm install; the golden icon appears</li></ol>
+<h3>iPhone</h3><ol><li>Open the site in Safari</li><li>Share button</li><li>“Add to Home Screen” → Add</li></ol></section>
+</main>
+<footer><div class="logo">Fourth Dimension Studio</div>
+<p>Architecture, AI and digital creativity — one connected studio.</p>
+<p class="socials"><a href="https://www.instagram.com/fourth.dimension.studio.ai/">Instagram</a><a href="https://t.me/FourthDimensionStudioAI">Telegram</a><a href="https://www.pinterest.com/fourthdimensionstudioai/">Pinterest</a><a href="https://www.youtube.com/@FourthDimensionStudioai">YouTube</a><a href="https://www.facebook.com/share/1GeGWH7cPd/">Facebook</a></p>
+<p><a href="/en/about-zahra/">About Zahra</a> · <a href="/en/privacy-policy/">Privacy Policy</a></p>
+<p>© 2026 Fourth Dimension Studio — Architecture × AI × Imagination</p></footer>
+<script>document.getElementById('see-more').addEventListener('click',function(){document.getElementById('more-prompts').classList.toggle('open');});</script>
 </body></html>
