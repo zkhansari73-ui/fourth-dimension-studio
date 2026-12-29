@@ -2,29 +2,104 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>العمارة × الذكاء الاصطناعي | Fourth Dimension Studio</title>
 <meta name="description" content="مجلة واستوديو متخصص في العمارة والذكاء الاصطناعي؛ نشرة يومية ومقالات وأدوات وكتب مجانية.">
-<style>*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#f2ead9;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#f2ead9;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
 a{color:#C6A15B;text-decoration:none}a:hover{text-decoration:underline}
 header{border-bottom:1px solid #2a2418;padding:18px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .logo{font-size:22px;font-weight:bold;color:#C6A15B}nav a{margin-inline-start:18px;color:#f2ead9}
 .langs a{margin-inline-start:10px;font-size:14px}
-main{max-width:1100px;margin:auto;padding:40px 5%}
-.hero h1{font-size:44px;line-height:1.4;color:#fff}.hero p{font-size:19px;color:#d8cdb4}
+main{max-width:1200px;margin:auto;padding:40px 5%}
+.hero{display:flex;direction:ltr;align-items:center;gap:4%}
+.hero-text{flex:1 1 43%}.hero-video{flex:0 0 53%}
+.hero-video video{width:100%;height:auto;display:block;border-radius:14px;background:#000}
+.hero h1{font-size:44px;line-height:1.4;color:#fff;margin:0 0 14px}.hero p{font-size:19px;color:#d8cdb4}
+.kicker{color:#C6A15B;letter-spacing:2px;font-size:13px;text-transform:uppercase}
 .btn{display:inline-block;background:#C6A15B;color:#111;padding:12px 26px;border-radius:8px;font-weight:bold}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:24px 0}
+.btn.ghost{background:transparent;color:#C6A15B;border:1px solid #C6A15B}
+.strip{background:#141109;border:1px solid #C6A15B;border-radius:10px;padding:14px 20px;margin:34px 0}
+h2{color:#C6A15B;margin-top:56px;font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:24px 0}
+.tools-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}
 .card{background:#141109;border:1px solid #2a2418;border-radius:12px;padding:20px}
-h2{color:#C6A15B;margin-top:48px}footer{border-top:1px solid #2a2418;padding:24px 5%;color:#a99f86;font-size:14px}
-.strip{background:#141109;border:1px solid #C6A15B;border-radius:10px;padding:14px 20px;margin:28px 0}
-li{margin:8px 0}</style></head><body>
+.card h3{margin-top:0;color:#fff}.card p{color:#d8cdb4}
+.num{color:#C6A15B;font-size:13px;letter-spacing:2px}
+.covers{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:24px 0}
+.covers a{display:block}.covers img{width:100%;height:auto;display:block;border-radius:8px}
+.globe-wrap{display:flex;align-items:center;gap:5%;flex-wrap:wrap}
+.globe{flex:0 0 300px;width:300px;height:300px;border-radius:50%;margin:auto;
+ background:radial-gradient(circle at 35% 30%,#3a2f16,#141109 65%);
+ border:1px solid #C6A15B;box-shadow:0 0 60px rgba(198,161,91,.25) inset,0 0 40px rgba(198,161,91,.15);
+ display:flex;align-items:center;justify-content:center;text-align:center;color:#C6A15B;font-weight:bold;padding:30px}
+.globe-caps{flex:1 1 320px}.globe-caps li{margin:10px 0}
+.more-prompts{display:none}.more-prompts.open{display:grid}
+footer{border-top:1px solid #2a2418;padding:28px 5%;color:#a99f86;font-size:14px;margin-top:60px}
+footer .socials a{margin-inline-end:16px}
+.install ol{margin:6px 0 18px}
+@media(max-width:760px){.hero{flex-direction:column}.hero-video{flex:none;width:100%}.hero-text{width:100%}
+.tools-row{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:32px}}
+</style>
+<!-- seo:start -->
+<link rel="canonical" href="https://fourth-dimension-studio.pages.dev/ar/">
+<link rel="alternate" hreflang="fa" href="https://fourth-dimension-studio.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://fourth-dimension-studio.pages.dev/en/">
+<link rel="alternate" hreflang="ar" href="https://fourth-dimension-studio.pages.dev/ar/">
+<link rel="alternate" hreflang="x-default" href="https://fourth-dimension-studio.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fourth Dimension Studio">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="العمارة × الذكاء الاصطناعي | Fourth Dimension Studio">
+<meta property="og:description" content="مجلة واستوديو متخصص في العمارة والذكاء الاصطناعي؛ نشرة يومية ومقالات وأدوات وكتب مجانية.">
+<meta property="og:url" content="https://fourth-dimension-studio.pages.dev/ar/">
+<meta property="og:image" content="https://fourth-dimension-studio.pages.dev/assets/home-cover-360.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="العمارة × الذكاء الاصطناعي | Fourth Dimension Studio">
+<meta name="twitter:description" content="مجلة واستوديو متخصص في العمارة والذكاء الاصطناعي؛ نشرة يومية ومقالات وأدوات وكتب مجانية.">
+<meta name="twitter:image" content="https://fourth-dimension-studio.pages.dev/assets/home-cover-360.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0a0a0a">
+<!-- seo:end -->
+</head><body>
 <header><div class="logo">Fourth Dimension Studio</div>
 <nav><a href="/ar/">الرئيسية</a><a href="/ar/articles/">المقالات</a><a href="/ar/newsletter/">النشرة اليومية</a><a href="/ar/about-zahra/">عن زهرا</a><a href="/ar/privacy-policy/">سياسة الخصوصية</a><span class="langs"><a href="/">فارسی</a><a href="/en/">English</a><a href="/ar/">العربية</a></span></nav></header>
-<main><section class="hero"><h1>أبعد مما تراه.</h1>
-<p>مساحات وهويات وتجارب رقمية مصممة كعالم واحد مترابط. مجلة واستوديو متخصص في العمارة والذكاء الاصطناعي.</p>
-<a class="btn" href="/ar/articles/">ادخل إلى البُعد الرابع</a></section>
-<div class="strip">أحدث نشرة: <a href="/ar/newsletter/">في عدد اليوم، الاثنين 7 دي 1405 — 28 ديسمبر 2026، تسعة أخبار في العمارة والتصميم تغطي 27 ديسمبر: بيت «رست» عند سفوح ألبرز الذي جعل السماء منظره الرئيسي، مطبخ طا</a></div>
-<h2>أدوات مجانية</h2><div class="grid"><div class="card"><h3>الأبعاد الذهبية</h3><p>النسب الذهبية لتصميم الفضاء</p></div><div class="card"><h3>حاسبة البناء</h3><p>حسابات إنشائية سريعة</p></div><div class="card"><h3>حاسبة مواد الغرفة</h3><p>تقدير مواد غرفة واحدة</p></div><div class="card"><h3>Sun Shadow</h3><p>ضوء الشمس والظل في التصميم</p></div></div>
-<h2>المقالات</h2><div class="grid"><div class="card"><h3>ذكاء Google الاصطناعي لاستوديوهات التصميم: البحث والصور والمراجعة</h3></div><div class="card"><h3>الذكاء الاصطناعي وغاودي: مبادئ التصميم والفضاء المدني وسير العمل</h3></div><div class="card"><h3>مكتبة Es Devlin اللامتناهية: الكتب والحركة والسرد المكاني</h3></div><div class="card"><h3>بيت فارنزورث: غرفة زجاجية على ثمانية أعمدة تُقرأ بالمخططات التوضيحية</h3></div><div class="card"><h3>ما هو المفهوم المعماري وكيف يُكتب؟ دليل كامل من الفكرة إلى العرض</h3></div><div class="card"><h3>أمثلة على المفهوم المعماري من مبانٍ مشهورة: ست أفكار غيّرت العالم</h3></div></div>
-<p><a href="/ar/articles/">مشاهدة كل المقالات</a></p>
-<h2>الكتب والبرومبتات</h2><p>كتاب «برومبتات الذكاء الاصطناعي للمعماريين» مع ٣٢ برومبتًا لـ ChatGPT Images وMidjourney وFirefly، إلى جانب كتب الاستوديو المجانية.</p>
-<h2>تصميم الفيلات والواجهات والتصميم الداخلي</h2><p>خدمات تصميم عن بُعد في كل أنحاء العالم. للبدء، أرسل كلمة «design» في رسالة مباشرة على إنستغرام الاستوديو: <a href="https://www.instagram.com/fourth.dimension.studio.ai/">@fourth.dimension.studio.ai</a></p></main>
-<footer>Fourth Dimension Studio — العمارة × الذكاء الاصطناعي | <a href="/ar/about-zahra/">عن زهرا</a> · <a href="/ar/privacy-policy/">سياسة الخصوصية</a></footer>
+<main>
+<section class="hero">
+<div class="hero-text" dir="rtl"><div class="kicker">مجلة واستوديو متخصص في العمارة والذكاء الاصطناعي</div>
+<h1>أبعد مما تراه.</h1><p>مساحات وهويات وتجارب رقمية مصممة كعالم واحد مترابط.</p>
+<a class="btn" href="/ar/articles/">ادخل إلى البُعد الرابع</a></div>
+<div class="hero-video"><video src="/assets/home-hero-video.mp4" poster="/assets/home-hero-poster.jpg" autoplay muted loop playsinline></video></div>
+</section>
+<div class="strip">أحدث نشرة (العدد ٥٢): <a href="/ar/newsletter/2026-12-28/">النشرة اليومية — الاثنين 28 ديسمبر 2026: بيت «رست» عند سفوح ألبرز وبطاقة البنك ذات القطعتين للجدة والحفيد</a></div>
+<section id="services"><h2>تصميم مصمم حسب الطلب.</h2><p>تصميم معماري وبالذكاء الاصطناعي، عن بعد، في أي مكان في العالم.</p>
+<div class="globe-wrap"><div class="globe">Fourth Dimension Studio</div>
+<ul class="globe-caps"><li>العمارة؛ من الفكرة إلى التصميم النهائي</li><li>الذكاء الاصطناعي والخدمات الرقمية</li><li>التصور بالذكاء الاصطناعي والتجارب الرقمية</li><li>أدوات تصميم مجانية</li><li>المجلة والمقالات</li></ul></div>
+<div class="grid"><div class="card"><h3>تصميم الفلل</h3><p>منزل متكامل مصمم حول موقعك وأسلوب حياتك.</p></div><div class="card"><h3>تصميم الواجهات</h3><p>واجهة لافتة لمبناك، منسجمة مع شارعه.</p></div><div class="card"><h3>التصميم الداخلي</h3><p>غرف تعمل بجمال، حتى أدق التفاصيل.</p></div></div>
+<p>خدمات تصميم الفلل والواجهات والتصميم الداخلي عن بُعد في كل أنحاء العالم؛ للبدء، أرسل كلمة «design» في رسالة مباشرة على إنستغرام الاستوديو: <a href="https://www.instagram.com/fourth.dimension.studio.ai/">@fourth.dimension.studio.ai</a></p></section>
+<section id="free-tools"><div class="kicker">أدوات مجانية</div><h2>أدوات مفيدة. مباشرة في متصفحك.</h2>
+<div class="tools-row"><div class="card"><div class="num">01 / GOLDEN</div><h3>المساحات الذهبية</h3><p>احسب أبعاد الغرف بالنسبة الذهبية (1:1.618) لمساحات متوازنة ومتناغمة تمامًا.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/golden-standalone.html">فتح الأداة ←</a></div><div class="card"><div class="num">02 / CALCULATOR</div><h3>حاسبة البناء</h3><p>حاسبات البناء: الهيكل والخرسانة والفولاذ والمواد والسلالم والأبعاد القياسية.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/building-calculator.html">فتح الأداة ←</a></div><div class="card"><div class="num">03 / MATERIALS</div><h3>حاسبة مواد الغرف</h3><p>احسب بدقة الدهان وورق الجدران والبلاط والسيراميك والباركيه والجبس والعزل والنعلات لكل مساحة.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/room-materials.html">فتح الأداة ←</a></div><div class="card"><div class="num">04 / SUN SHADOW</div><h3>ظل الشمس</h3><p>احسب زوايا الشمس وأطوال الظل لأي موقع وتاريخ ووقت.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/sun-shadow-standalone.html">فتح الأداة ←</a></div></div>
+<p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/tools/">استكشف كل الأدوات ←</a></p></section>
+<section id="articles"><h2>مقالات متخصصة</h2>
+<div class="covers"><a href="/ar/articles/smart-home-architecture-ai/"><img src="/assets/home-cover-360.jpg" alt="المنزل الذكي في عمارة اليوم؛ حين يتعلّم المبنى" loading="lazy"></a><a href="/ar/articles/modern-villa-hot-arid-climate/"><img src="/assets/home-cover-358.jpg" alt="الفيلا الحديثة في المناخ الحار الجاف؛ من الفناء المركزي إلى محاكاة الذكاء الاصطناعي" loading="lazy"></a><a href="/ar/articles/ai-facade-design/"><img src="/assets/home-cover-322.jpg" alt="الذكاء الاصطناعي في تصميم الواجهات؛ من الفكرة إلى الواقع القابل للتنفيذ" loading="lazy"></a><a href="/ar/articles/biophilic-architecture/"><img src="/assets/home-cover-321.jpg" alt="العمارة البيوفيليَّة؛ حين تدخل الطبيعة إلى المبنى" loading="lazy"></a><a href="/ar/articles/sustainable-architecture-green-buildings/"><img src="/assets/home-cover-195.jpg" alt="المباني؛ الفاعل الصامت في أزمة المناخ" loading="lazy"></a><a href="/ar/articles/ai-home-renovation-survey-design-options/"><img src="/assets/home-cover-181.jpg" alt="الذكاء الاصطناعي في تجديد المنزل: من الرفع إلى مقارنة البدائل" loading="lazy"></a></div>
+<p><a href="/ar/articles/">مشاهدة كل المقالات</a></p></section>
+<section id="free-books"><h2>سبعة كتب، سبع طرق للتصميم بشكل أفضل،</h2><p>من موجّهات الذكاء الاصطناعي إلى الفلل الحديثة وإعادة استخدام المباني القديمة — كل كتاب أداة عملية للعمارة، مجاني للقراءة والتنزيل.</p>
+<div class="grid"><div class="card"><h3>AI Prompts for Architects</h3><p>32 original AI image prompts for architects — free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/ai-prompts-for-architects.html">اقرأ</a></div><div class="card"><h3>Passive and Low-Energy Homes with AI</h3><p>Passive and low-energy homes designed with AI.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/passive-low-energy-homes-ai.html">اقرأ</a></div><div class="card"><h3>Architecture of Light: Designing with Natural Light and Shadow</h3><p>Designing with natural light and shadow.</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/architecture-of-light.html">اقرأ</a></div><div class="card"><h3>Modern Villas with AI</h3><p>A practical guide to designing a villa, from first idea to a buildable design — free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/modern-villas-with-ai.html">اقرأ</a></div><div class="card"><h3>Adaptive Reuse: Transforming Old Buildings into Fresh Spaces</h3><p>Give an old building a new life — without erasing what made it worth keeping — free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/adaptive-reuse.html">اقرأ</a></div><div class="card"><h3>Courtyard Houses and Light</h3><p>Designing homes around open-air rooms - courtyards, light and shade - free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/courtyard-houses-and-light.html">اقرأ</a></div><div class="card"><h3>Small, Smart and Multifunctional Homes</h3><p>Practical ideas for living well in less space - free</p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/small-smart-multifunctional-homes.html">اقرأ</a></div></div>
+<p><a href="https://fourth-dimension-studio.infinityfreeapp.com/wp-content/themes/fourth-dimension-theme/site/books/ai-prompts-for-architects.html">تصفح جميع الكتب</a></p></section>
+<section id="prompts"><div class="kicker">برومبتات</div><h2>برومبتات مجانية</h2><p>مقاطع الفيديو موجودة على إنستغرام، وبرومبتاتها المجانية موجودة هنا؛ وعند وصول المحتوى الحقيقي، ستفتح كل بطاقة صفحة البرومبت الخاصة بها.</p>
+<div class="grid"><div class="card"><div class="num">مجاني</div><h3>MATERIAL PORTAL</h3><p>اصنع فيلم بوابة مواد من مبناك الخاص — لوحة القصة أولًا، ثم الفيديو.</p><a href="#prompts">فتح البرومبت ←</a></div><div class="card"><div class="num">مجاني</div><h3>SPEED-RAMP APARTMENT</h3><p>جولة شقة لمدة 10 ثوانٍ بمنظور الشخص الأول مع تسريع متغير — دخول وخروج مباشر.</p><a href="#prompts">فتح البرومبت ←</a></div><div class="card"><div class="num">مجاني</div><h3>VILLA INTERFACE</h3><p>إعلان معماري CGI واقعي لمدة 10 ثوانٍ — يد تبني وتشكّل وتضيء فيلا مصغّرة.</p><a href="#prompts">فتح البرومبت ←</a></div></div>
+<div class="grid more-prompts" id="more-prompts"><div class="card"><div class="num">مجاني</div><h3>ORIGAMI</h3><p>A 10-second photorealistic cinematic interior transformation — one finger snap unfolds an unfinished room into a luxury living room.</p><a href="#prompts">فتح البرومبت ←</a></div><div class="card"><div class="num">مجاني</div><h3>TOWER ASSEMBLY</h3><p>A 10-second photorealistic first-person construction sequence — gloved hands assemble a blue-glass tower from its foundation.</p><a href="#prompts">فتح البرومبت ←</a></div><div class="card"><div class="num">مجاني</div><h3>SOFA REBORN</h3><p>A 10-second photorealistic cinematic furniture transformation — hand gestures turn a ruined sofa into a luxury ivory bouclé sofa and room.</p><a href="#prompts">فتح البرومبت ←</a></div></div>
+<p><button class="btn ghost" id="see-more" type="button">See more</button></p>
+<p>قريبًا: البرومبتات الحقيقية قادمة قريبًا.</p></section>
+<section id="shop"><h2>ملفات وكتب وأنظمة إبداعية.</h2>
+<p><a class="btn" href="#">زيارة المتجر ↗</a></p></section>
+<section id="install-app" class="install"><h2>تثبيت تطبيق الاستوديو</h2><p>مثل تطبيق، على الشاشة الرئيسية لهاتفك</p>
+<h3>أندرويد</h3><ol><li>كروم ← قائمة النقاط الثلاث</li><li>«تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»</li><li>تأكيد التثبيت؛ تظهر الأيقونة الذهبية</li></ol>
+<h3>آيفون</h3><ol><li>افتح الموقع في سفاري</li><li>زر المشاركة</li><li>«إضافة إلى الشاشة الرئيسية» ← Add</li></ol></section>
+</main>
+<footer><div class="logo">Fourth Dimension Studio</div>
+<p>العمارة والذكاء الاصطناعي والإبداع الرقمي في استوديو واحد مترابط.</p>
+<p class="socials"><a href="https://www.instagram.com/fourth.dimension.studio.ai/">إنستغرام</a><a href="https://t.me/FourthDimensionStudioAI">تيليغرام</a><a href="https://www.pinterest.com/fourthdimensionstudioai/">بينترست</a><a href="https://www.youtube.com/@FourthDimensionStudioai">يوتيوب</a><a href="https://www.facebook.com/share/1GeGWH7cPd/">فيسبوك</a></p>
+<p><a href="/ar/about-zahra/">عن زهرا</a> · <a href="/ar/privacy-policy/">سياسة الخصوصية</a></p>
+<p>© 2026 استوديو البُعد الرابع — العمارة × الذكاء × الخيال</p></footer>
+<script>document.getElementById('see-more').addEventListener('click',function(){document.getElementById('more-prompts').classList.toggle('open');});</script>
 </body></html>
